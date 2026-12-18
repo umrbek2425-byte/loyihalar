@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="2. Raqamlar kopaytmasi"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 05:33:00 PM"/>
+        <attribute name="created" value="VXNlcjs7MjAyNi0xMi0xODswNTozMzowMCBQTTsx"/>
+        <attribute name="edited" value="VXNlcjs7MjAyNi0xMi0xODswNTozMzowMCBQTTsx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N, d, prod" type="Integer" array="False" size=""/>
+            <input variable="N"/>
+            <if expression="N == 0">
+                <then>
+                    <output expression="0" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="prod" expression="1"/>
+                    <while expression="N &gt; 0">
+                        <assign variable="d" expression="N % 10"/>
+                        <assign variable="prod" expression="prod * d"/>
+                        <assign variable="N" expression="N / 10"/>
+                    </while>
+                    <output expression="prod" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

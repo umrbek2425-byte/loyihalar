@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="1. Raqamlar yigindisi"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 05:33:00 PM"/>
+        <attribute name="created" value="VXNlcjs7MjAyNi0xMi0xODswNTozMzowMCBQTTsx"/>
+        <attribute name="edited" value="VXNlcjs7MjAyNi0xMi0xODswNTozMzowMCBQTTsx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N, d, sum" type="Integer" array="False" size=""/>
+            <assign variable="sum" expression="0"/>
+            <input variable="N"/>
+            <while expression="N &gt; 0">
+                <assign variable="d" expression="N % 10"/>
+                <assign variable="sum" expression="sum + d"/>
+                <assign variable="N" expression="N / 10"/>
+            </while>
+            <output expression="sum" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

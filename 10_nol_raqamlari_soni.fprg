@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="10. Nol raqamlari soni"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 05:33:00 PM"/>
+        <attribute name="created" value="VXNlcjs7MjAyNi0xMi0xODswNTozMzowMCBQTTsx"/>
+        <attribute name="edited" value="VXNlcjs7MjAyNi0xMi0xODswNTozMzowMCBQTTsx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N, d, count" type="Integer" array="False" size=""/>
+            <input variable="N"/>
+            <if expression="N == 0">
+                <then>
+                    <assign variable="count" expression="1"/>
+                </then>
+                <else>
+                    <assign variable="count" expression="0"/>
+                    <while expression="N &gt; 0">
+                        <assign variable="d" expression="N % 10"/>
+                        <if expression="d == 0">
+                            <then>
+                                <assign variable="count" expression="count + 1"/>
+                            </then>
+                            <else/>
+                        </if>
+                        <assign variable="N" expression="N / 10"/>
+                    </while>
+                </else>
+            </if>
+            <output expression="count" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

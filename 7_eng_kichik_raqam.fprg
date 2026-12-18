@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="3.0">
+    <attributes>
+        <attribute name="name" value="7. Eng kichik raqam"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 05:33:00 PM"/>
+        <attribute name="created" value="VXNlcjs7MjAyNi0xMi0xODswNTozMzowMCBQTTsx"/>
+        <attribute name="edited" value="VXNlcjs7MjAyNi0xMi0xODswNTozMzowMCBQTTsx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N, d, minD" type="Integer" array="False" size=""/>
+            <input variable="N"/>
+            <if expression="N == 0">
+                <then>
+                    <assign variable="minD" expression="0"/>
+                </then>
+                <else>
+                    <assign variable="minD" expression="9"/>
+                    <while expression="N &gt; 0">
+                        <assign variable="d" expression="N % 10"/>
+                        <if expression="d &lt; minD">
+                            <then>
+                                <assign variable="minD" expression="d"/>
+                            </then>
+                            <else/>
+                        </if>
+                        <assign variable="N" expression="N / 10"/>
+                    </while>
+                </else>
+            </if>
+            <output expression="minD" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
